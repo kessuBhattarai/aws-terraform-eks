@@ -1,6 +1,7 @@
 data "aws_availability_zones" "available" {
   state = "available"
 }
+
 module "vpc" {
   source = "git::https://github.com/kessuBhattarai/aws-modules-.git//vpc?ref=main"
 
