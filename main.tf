@@ -3,7 +3,7 @@ data "aws_availability_zones" "available" {
 }
 
 module "vpc" {
-  source = "git::https://github.com/kessuBhattarai/aws-modules-.git//vpc?ref=main"
+  source = "git::https://github.com/kessuBhattarai/aws-modules.git//vpc?ref=main"
 
   vpc_name        = var.vpc_name
   vpc_cidr        = var.vpc_cidr
@@ -13,12 +13,12 @@ module "vpc" {
   tags            = var.tags
 }
 module "ecr" {
-  source = "git::https://github.com/kessuBhattarai/aws-modules-.git//ecr?ref=main"
+  source = "git::https://github.com/kessuBhattarai/aws-modules.git//ecr?ref=main"
   name   = var.ecr_repository_name
   tags   = var.tags
 }
 module "eks" {
-  source = "git::https://github.com/kessuBhattarai/aws-modules-.git//eks?ref=main"
+  source = "git::https://github.com/kessuBhattarai/aws-modules.git//eks?ref=main"
 
   cluster_name            = var.cluster_name
   kubernetes_version      = var.kubernetes_version
